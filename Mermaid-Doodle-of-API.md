@@ -5,7 +5,7 @@ flowchart LR
     C ----> D["Product"] & E["Inventory"] & F["Location"] & G["Content"] & H["Search"] & I["Lead"]
     D <--> K{{"KeyVault"}} & S{{"Storage"}} & L{{"Function App"}} & ASP{{"App Service Plan"}} & MI{{"Managed Identity"}} & T{{"Private Endpoints"}} & R{{"Private Runner"}}
     B <--> Z[["WAF Policy"]] & V[["Custom Policy"]] & TLS[["TLS Certificate"]]
-    C <--> Y[["Routes"]] & X[["Authentication"]] & W[["Caching"]]
+    C <--> Y[["Policy"]] & X[["Authentication"]] & W[["Caching"]]
     D & E -----> SBCU(Service Bus Customer) 
     D & E ----- SBCO(Service Bus Construction)
     SBCU ---> SBCUPE(Private Endpoint)
@@ -14,9 +14,12 @@ flowchart LR
      T:::todo
      R:::todo
      X:::todo
+     Y:::todo
      W:::todo
      SBCOPE:::todo
      SBCUPE:::todo
+     B:::dev
+     C:::dev
      D:::sbx
      E:::sbx
     classDef todo fill:red
