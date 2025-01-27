@@ -6,12 +6,22 @@ flowchart LR
     D <--> K{{"KeyVault"}} & S{{"Storage"}} & L{{"Function App"}} & ASP{{"App Service Plan"}} & MI{{"Managed Identity"}} & T{{"Private Endpoints"}} & R{{"Private Runner"}}
     B <--> Z[["WAF Policy"]] & V[["Custom Policy"]] & TLS[["TLS Certificate"]]
     C <--> Y[["Routes"]] & X[["Authentication"]] & W[["Caching"]]
+    D & E -----> SBCU(Service Bus Customer) 
+    D & E ----- SBCO(Service Bus Construction)
+    SBCU ---> SBCUPE(Private Endpoint)
+    SBCO ---> SBCOPE(Private Endpoint)
 
      T:::todo
      R:::todo
      X:::todo
      W:::todo
+     SBCOPE:::todo
+     SBCUPE:::todo
+     D:::sbx
+     E:::sbx
     classDef todo fill:red
+    classDef dev fill:green
+    classDef sbx fill:yellow
     linkStyle 0 stroke:#00C853,fill:none
     linkStyle 1 stroke:#00C853,fill:none
     linkStyle 2 stroke:#00C853,fill:none
