@@ -4,7 +4,7 @@ flowchart LR
 
 B <--> Z[[WAF Policy]] & V[[Custom Policy]] & TLS[[TLS Certificate]]
 
-C <--> PR{{Private Runner}} & PE{{Private Endpoint}}
+C <--> PR{{Private Runner Deployment}} & PE{{Private Endpoint}}
 
     classDef todo fill:red
     classDef dev fill:green
@@ -12,6 +12,8 @@ C <--> PR{{Private Runner}} & PE{{Private Endpoint}}
     PR:::todo
     B:::dev
     C:::dev
-
+    PE:::dev
+    TLS:::dev
+    Z:::dev
 
 
